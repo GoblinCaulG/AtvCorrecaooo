@@ -1,4 +1,4 @@
-Aqui está uma sugestão de README estruturada para o seu projeto, focada na funcionalidade e na estrutura do TAD.
+
 
 TAD - Inserção em Ordem Decrescente Este projeto implementa um Tipo Abstrato de Dados (TAD) em Java para gerenciar a inserção de elementos em vetores estáticos (arrays), garantindo que a lista permaneça sempre organizada em ordem decrescente.
 
